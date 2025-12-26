@@ -1,0 +1,9 @@
+intents:
+  - greeting
+  - order_status
+
+responses:
+  utter_greeting:
+    - text: "Hello! How can I help you?"
+  utter_order_status:
+    - text: "Please provide your order ID."

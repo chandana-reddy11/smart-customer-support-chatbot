@@ -1,0 +1,4 @@
+streamlit
+rasa
+openai
+python-telegram-bot
